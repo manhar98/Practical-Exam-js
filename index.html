@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product CRUD</title>
+
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Product CRUD App</h1>
+
+<div class="form">
+    <input type="text" id="title" placeholder="Product Title">
+
+    <input type="number" id="price" placeholder="Price">
+
+    <input type="text" id="image" placeholder="Image URL">
+
+    <select id="category">
+        <option value="">Select Category</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Books">Books</option>
+        <option value="Sports">Sports</option>
+    </select>
+
+    <button onclick="addProduct()">Save Product</button>
+</div>
+
+<div class="controls">
+
+    <input type="text" id="search" placeholder="Search Product">
+
+    <select id="filter">
+        <option value="">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Books">Books</option>
+        <option value="Sports">Sports</option>
+    </select>
+
+    <select id="sort">
+        <option value="">Sort Price</option>
+        <option value="low">Low To High</option>
+        <option value="high">High To Low</option>
+    </select>
+
+</div>
+
+<div class="products" id="productList"></div>
+
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
